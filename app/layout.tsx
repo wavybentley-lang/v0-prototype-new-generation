@@ -24,12 +24,12 @@ const dancingScript = Dancing_Script({
   display: 'swap',
 })
 
-const siteUrl = 'https://v0-prototype-nino-andra-dance-acade.vercel.app'
+const siteUrl = 'https://v0-prototype-new-generation.vercel.app'
 const siteName = 'New Generation Dance'
 const siteTitle = 'New Generation Dance | Scuola di danza a Pagani'
 const siteDescription =
   'New Generation Dance e una scuola di danza a Pagani con corsi di Hip Hop, Danza Moderna e Pilates.'
-const ogImage = `${siteUrl}/NinonAndra/ogimage.jpg`
+const ogImage = `${siteUrl}/newgeneration/ogimage.jpg`
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
